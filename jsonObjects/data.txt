@@ -1,0 +1,1 @@
+{"akhil": {"Hno": 502, "BuildName": "sr sriman residency", "pincode": 500049}, "chotu": {"Hno": 100, "BuildName": "jp city", "pincode": 500049}}

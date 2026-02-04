@@ -1,0 +1,12 @@
+a=53
+b=62
+total=a+b
+print(total)
+print(a-b)
+print(a/b)
+print(a%b)
+print(b/a)
+print(a**b)
+print(5/2)
+print(round(2/3,2))
+print(3-2.6)
